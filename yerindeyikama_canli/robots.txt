@@ -1,0 +1,46 @@
+# Yerinde Yıkama - robots.txt
+# İstanbul Koltuk Yıkama ve Halı Temizliği Hizmeti
+
+User-agent: *
+Allow: /
+
+# Arama motorları
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# Yapay zeka botları (AI önerilerinde görünürlük için)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap konumu
+Sitemap: https://istanbulyerindekoltukyikama.com/sitemap.xml

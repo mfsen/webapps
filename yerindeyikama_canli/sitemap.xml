@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+    <!-- Ana Sayfa -->
+    <url>
+        <loc>https://istanbulyerindekoltukyikama.com/</loc>
+        <lastmod>2026-07-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://istanbulyerindekoltukyikama.com/assets/brand.png</image:loc>
+            <image:title>Yerinde Yıkama - İstanbul Koltuk Yıkama Hizmeti</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://istanbulyerindekoltukyikama.com/assets/temizkoltuk2.jpeg</image:loc>
+            <image:title>Koltuk Yıkama Sonrası - Temiz Koltuk</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://istanbulyerindekoltukyikama.com/assets/kirlikoltuk2.jpeg</image:loc>
+            <image:title>Koltuk Yıkama Öncesi - Kirli Koltuk</image:title>
+        </image:image>
+    </url>
+
+</urlset>

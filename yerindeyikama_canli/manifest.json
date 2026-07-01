@@ -1,0 +1,22 @@
+{
+  "name": "Yerinde Yıkama",
+  "short_name": "Yerinde",
+  "description": "Yerinde koltuk, halı ve tekstil temizliği hizmetleri",
+  "start_url": ".",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#fdfbf7",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

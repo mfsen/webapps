@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editör / IDE
+.vscode/
+.idea/
+*.swp
+
+# Deploy paketleri ve arşivler
+*.zip
+*.tar.gz
+
+# Loglar ve geçici dosyalar
+*.log
+*.tmp
+*.bak
+
+# Node (ileride build aracı kullanılırsa)
+node_modules/
+
+# Claude Code yerel ayarları
+.claude/settings.local.json
